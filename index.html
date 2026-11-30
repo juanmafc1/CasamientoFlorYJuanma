@@ -29,7 +29,10 @@
          <div class="separador">❧</div>
         <p class ="mensaje">¡Nos casamos!</p>
 
-        <p class="fecha">20 de marzo de 2027</p>
+        <p class="fecha">20 de marzo de 2027
+            14:00 hs</p>
+        </p>
+        
          <a href="#galeria" class="boton">
             Descubrí nuestra invitación
          </a>
@@ -56,7 +59,8 @@
     </button>
 
     <!-- TORTA -->
-    <button class="collage-foto foto-torta" type="button">
+    <button class="collage-foto foto-torta" type="button"
+    onclick="abrirModal('modalTorta')">
         <img src="img/Torta.jpeg" alt="Torta de limón">
     </button>
 
@@ -423,6 +427,37 @@
     📅 Agregar a Google Calendar
 </a>
 
+        </div>
+
+    </div>
+
+</div>
+<!-- MODAL TORTA -->
+<div id="modalTorta" class="modal">
+
+    <div class="modal-contenido editorial">
+
+        <button class="cerrar-modal"
+                type="button"
+                onclick="cerrarModal('modalTorta')">
+            &times;
+        </button>
+
+        <div class="modal-imagen">
+            <img src="img/Ramo.jpeg"
+                 alt="Fotografía Ramo">
+        </div>
+
+        <div class="modal-informacion">
+            <h2>Brindis</h2>
+            <p class="modal-subtitulo">
+                ¡Se vienen varios momentos!
+            </p>            
+            <p>Vamos a cortar la torta, tirar el ramo y también la caja del whisky.
+                Y para el brindis, si alguien tiene ganas de decir unas palabras, contar alguna anécdota
+                o recuerdo con nosotros, ¡está más que invitado!.
+                La idea es compartir esos momentos y, sobre todo, pasarla bien juntos.
+            </p>        
         </div>
 
     </div>
