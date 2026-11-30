@@ -193,6 +193,10 @@ h1 span {
         font-size: 42px;
         
     }
+    .h1 span{
+        color: #879783;
+    font-style: normal;
+    }
 
     .mensaje {
         font-size: 20px;
