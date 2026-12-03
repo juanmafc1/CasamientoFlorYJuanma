@@ -988,6 +988,15 @@ button.foto {
     bottom: 25%;
     right: 13%;
 }
+/* decoracion click*/ 
+
+.deco-foto-click{
+    position: absolute;
+    background: transparent;
+    width: 16%;
+    top: -15%;
+    left: 44%;
+    }
 
 
 /* =========================
@@ -1304,6 +1313,13 @@ button.foto {
         width: 18%;
         bottom: -2%;
         left: 75%;    
+    }
+    .deco-foto-click{
+       position: absolute;
+    background: transparent;
+    width: 47%;
+        top: -18%;
+        left: 25%;
     }
     
     .foto-feriados{
