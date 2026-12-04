@@ -1,5 +1,5 @@
 
-function abrirModal(id) {
+/*function abrirModal(id) {
 
     const modal = document.getElementById(id);
 
@@ -8,9 +8,22 @@ function abrirModal(id) {
         document.body.style.overflow = "hidden";
     }
 
+}*/
+function abrirModal(id) {
+
+    const modal = document.getElementById(id);
+
+    if (modal && !modal.classList.contains("activo")) {
+
+        modal.classList.add("activo");
+        document.body.style.overflow = "hidden";
+
+        history.pushState({ modal: id }, "");
+
+    }
 }
 
-function cerrarModal(id) {
+/*function cerrarModal(id) {
 
     const modal = document.getElementById(id);
 
@@ -19,6 +32,22 @@ function cerrarModal(id) {
         document.body.style.overflow = "";
     }
 
+}*/
+
+function cerrarModal(id, desdeAtras = false) {
+
+    const modal = document.getElementById(id);
+
+    if (modal && modal.classList.contains("activo")) {
+
+        modal.classList.remove("activo");
+        document.body.style.overflow = "";
+
+        if (!desdeAtras && history.state?.modal === id) {
+            history.back();
+        }
+
+    }
 }
 
 // Cerrar al hacer clic fuera de la ventana
@@ -112,4 +141,14 @@ async function copiarAlias() {
     }
 
 }
+
+window.addEventListener("popstate", function () {
+
+    const modal = document.querySelector(".modal.activo");
+
+    if (modal) {
+        cerrarModal(modal.id, true);
+    }
+
+});
 
